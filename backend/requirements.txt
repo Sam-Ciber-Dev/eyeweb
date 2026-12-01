@@ -58,5 +58,5 @@ groq>=0.4.0
 # ===========================================
 
 # --- TOTP (Time-based One-Time Password) ---
-pyotp>=2.9.0
+pyotp>=2.12.2
 aiosmtplib>=5.1.0
