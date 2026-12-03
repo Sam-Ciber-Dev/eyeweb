@@ -18,7 +18,7 @@ pyarrow>=14.0.0
 
 # --- HTTP Requests ---
 # Para obter dados de APIs externas (se necessário)
-requests>=2.33.1
+requests>=2.34.2
 
 # --- Variáveis de Ambiente ---
 # Carregamento seguro de .env
